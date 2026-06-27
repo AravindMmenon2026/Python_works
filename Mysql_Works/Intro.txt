@@ -1,0 +1,17 @@
+#query for listing all databases
+
+# mysql>show database;
+
+#query for creating a new database
+
+# mysql> create a database database_name;
+# 
+# eg: mysql> create database sellit_db;
+
+#query for switch into a database;
+#  
+ mysql > use database_name;
+
+ eg: use dsellit_db;
+
+ 

@@ -1,0 +1,12 @@
+km=int(input("enter km"))
+
+
+if km <=5:
+    fare = km*10
+elif km<=10:
+    fare = (5*10) + ((km-5)*8)
+    
+else:
+    fare = (5 * 10)+(5*8) + ((km-10)*5)
+print("total taxi fare",fare)
+

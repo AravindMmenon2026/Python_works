@@ -1,0 +1,14 @@
+ONLINE SHOPPING CUSTOMERS DATASET
+
+customers = [
+    {"customer_id": 101, "name": "Arjun", "gender": "Male", "age": 22, "city": "Kochi", "orders": 5, "total_spent": 12000},
+    {"customer_id": 102, "name": "Meera", "gender": "Female", "age": 28, "city": "Thrissur", "orders": 12, "total_spent": 45000},
+    {"customer_id": 103, "name": "Rahul", "gender": "Male", "age": 35, "city": "Kozhikode", "orders": 8, "total_spent": 22000},
+    {"customer_id": 104, "name": "Anjali", "gender": "Female", "age": 19, "city": "Kochi", "orders": 3, "total_spent": 5000},
+    {"customer_id": 105, "name": "Vivek", "gender": "Male", "age": 42, "city": "Palakkad", "orders": 15, "total_spent": 78000},
+    {"customer_id": 106, "name": "Sneha", "gender": "Female", "age": 31, "city": "Thrissur", "orders": 10, "total_spent": 32000},
+    {"customer_id": 107, "name": "Akhil", "gender": "Male", "age": 24, "city": "Kottayam", "orders": 6, "total_spent": 15000},
+    {"customer_id": 108, "name": "Priya", "gender": "Female", "age": 38, "city": "Kochi", "orders": 18, "total_spent": 95000},
+    {"customer_id": 109, "name": "Nithin", "gender": "Male", "age": 29, "city": "Kannur", "orders": 4, "total_spent": 8000},
+    {"customer_id": 110, "name": "Lakshmi", "gender": "Female", "age": 26, "city": "Thrissur", "orders": 7, "total_spent": 21000}
+]

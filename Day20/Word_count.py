@@ -1,0 +1,11 @@
+Words=["hello","hai","hai","hai","hello"]
+
+word_count={}
+
+for w in Words:
+    if w in word_count:
+        word_count[w]+=1
+    else:
+        word_count[w]=1
+
+print(word_count)
